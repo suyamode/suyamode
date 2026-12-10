@@ -2,7 +2,7 @@
 <h1 align="center">Hi, I'm Hana B. 👋 🔥</h1>
 
 <h3 align="center">
-  Computer Science Student | Full-Stack & Web Developer | Node.js + Express.js + Tailwind | Learning React.js 🚀 | DSA & Competitive Programming | picoCTF & Cybersecurity Enthusias | Reader + Writer + Sketch Artist | Gym Rat in Training 🏋️‍♀️| fourthwing-aholic | Music
+  Computer Science Student | Full-Stack & Web Developer | Node.js + Express.js + Tailwind |React.js 🚀 | DSA & Competitive Programming | Learning Python | Reader + Writer + Sketch Artist | A Gym-rat wanna-be 🏋️‍♀️| fourthwing-aholic | Music Enthusiast
 </h3>
 
 <p align="center">
@@ -25,7 +25,7 @@ const hana = {
     languages: ["JavaScript", "Java", "Python", "C++"],
     currentFocus: ["Full-Stack Web Development", "DSA", "CTFs"],
     stack: ["Node.js", "Express.js", "Tailwind CSS", "Bootstrap", "Git", "GitHub"],
-    learning: ["React.js"],
+    learning: ["React.js","Python"],
     hobbies: ["Drawing", "Reading", "Writing", "Coding"],
     funFact: "Debugs code and have conversation with my book characters with the same stubbornness"
 };
