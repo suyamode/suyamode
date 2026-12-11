@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="460" viewBox="0 0 1000 460" role="img" aria-label="Hana Birhanu, Computer Science undergraduate and full-stack developer in Addis Ababa">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b132b"/><stop offset="1" stop-color="#06101f"/></linearGradient>
+  <linearGradient id="nm" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFB703"/><stop offset=".55" stop-color="#FB8500"/><stop offset="1" stop-color="#8ECAE6"/></linearGradient>
+  <radialGradient id="glow" cx=".78" cy=".45" r=".5"><stop offset="0" stop-color="#219EBC" stop-opacity=".22"/><stop offset="1" stop-color="#219EBC" stop-opacity="0"/></radialGradient>
+  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#8ECAE6" opacity=".13"/></pattern>
+  <pattern id="tibeb" width="48" height="14" patternUnits="userSpaceOnUse">
+    <rect width="48" height="14" fill="#0b132b"/>
+    <path d="M0 7 7 0 14 7 7 14Z" fill="#FFB703"/><path d="M14 7 19 2 24 7 19 12Z" fill="#FB8500"/>
+    <path d="M24 7 31 0 38 7 31 14Z" fill="#219EBC"/><path d="M38 7 43 2 48 7 43 12Z" fill="#8ECAE6"/>
+  </pattern>
+  <clipPath id="card"><rect width="1000" height="460" rx="20"/></clipPath>
+</defs>
+<style>
+  .sans{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif}
+  .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
+  .strip{animation:slide 5s linear infinite}
+  @keyframes slide{to{transform:translateX(-48px)}}
+  .rise{opacity:0;animation:rise .7s cubic-bezier(.2,.7,.2,1) forwards}
+  @keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+  .o{opacity:0;animation:fade .35s ease forwards}
+  @keyframes fade{to{opacity:1}}
+  .cov{animation:type .75s steps(16) both}
+  @keyframes type{to{transform:translateX(170px)}}
+  .cur{animation:blink 1s steps(1) infinite}
+  @keyframes blink{50%{opacity:0}}
+  .ring{transform-box:fill-box;transform-origin:center;animation:ping 1.8s ease-out infinite}
+  @keyframes ping{from{transform:scale(1);opacity:.8}to{transform:scale(2.6);opacity:0}}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;opacity:1!important}}
+</style>
+<g clip-path="url(#card)">
+  <rect width="1000" height="460" fill="url(#bg)"/>
+  <rect width="1000" height="460" fill="url(#dots)"/>
+  <rect width="1000" height="460" fill="url(#glow)"/>
+  <rect class="strip" x="0" y="0" width="1096" height="14" fill="url(#tibeb)"/>
+  <rect class="strip" x="0" y="446" width="1096" height="14" fill="url(#tibeb)"/>
+
+  <!-- left: identity -->
+  <g class="rise" style="animation-delay:.1s"><text x="56" y="112" class="mono" font-size="16" fill="#4CC9F0">ሰላም, hello world</text></g>
+  <g class="rise" style="animation-delay:.25s"><text x="52" y="196" class="sans" font-size="84" font-weight="800" letter-spacing="-2" fill="url(#nm)">Hana</text></g>
+  <g class="rise" style="animation-delay:.4s"><text x="52" y="276" class="sans" font-size="84" font-weight="800" letter-spacing="-2" fill="url(#nm)">Birhanu</text></g>
+  <g class="rise" style="animation-delay:.6s">
+    <text x="56" y="318" class="sans" font-size="18" fill="#e6edf3">Computer Science undergrad, full-stack developer</text>
+    <text x="56" y="346" class="sans" font-size="16" fill="#8b949e">Based in Addis Ababa, Ethiopia</text>
+  </g>
+  <g class="rise" style="animation-delay:.8s">
+    <rect x="56" y="370" width="236" height="36" rx="18" fill="#FFB703" fill-opacity=".08" stroke="#FFB703" stroke-opacity=".6"/>
+    <circle class="ring" cx="78" cy="388" r="5" fill="none" stroke="#FFB703"/>
+    <circle cx="78" cy="388" r="5" fill="#FFB703"/>
+    <text x="94" y="393" class="sans" font-size="15" fill="#FFB703">Open to internships</text>
+  </g>
+
+  <!-- right: terminal -->
+  <g class="rise" style="animation-delay:.3s">
+    <rect x="520" y="70" width="430" height="320" rx="14" fill="#0d1b2a" stroke="#1f3b57"/>
+    <path d="M520 84a14 14 0 0 1 14-14h402a14 14 0 0 1 14 14v22H520Z" fill="#12263a"/>
+    <circle cx="542" cy="89" r="6" fill="#FB8500"/><circle cx="562" cy="89" r="6" fill="#FFB703"/><circle cx="582" cy="89" r="6" fill="#219EBC"/>
+    <text x="735" y="94" text-anchor="middle" class="mono" font-size="13" fill="#8b949e">hana@addis: ~</text>
+  </g>
+  <g class="mono" font-size="14.5">
+    <g class="o" style="animation-delay:.9s"><text x="544" y="148" fill="#e6edf3"><tspan fill="#FFB703">$</tspan> whoami</text><rect class="cov" style="animation-delay:1.1s" x="556" y="134" width="170" height="20" fill="#0d1b2a"/></g>
+    <text class="o" style="animation-delay:2s" x="544" y="174" fill="#8ECAE6">hana, builds clean things for the web</text>
+
+    <g class="o" style="animation-delay:2.4s"><text x="544" y="212" fill="#e6edf3"><tspan fill="#FFB703">$</tspan> cat stack.txt</text><rect class="cov" style="animation-delay:2.6s" x="556" y="198" width="170" height="20" fill="#0d1b2a"/></g>
+    <text class="o" style="animation-delay:3.5s" x="544" y="238" fill="#8ECAE6">node, express, react, mysql, tailwind</text>
+
+    <g class="o" style="animation-delay:3.9s"><text x="544" y="276" fill="#e6edf3"><tspan fill="#FFB703">$</tspan> ./grind --daily</text><rect class="cov" style="animation-delay:4.1s" x="556" y="262" width="170" height="20" fill="#0d1b2a"/></g>
+    <text class="o" style="animation-delay:5s" x="544" y="302" fill="#4CC9F0">leetcode <tspan fill="#FFB703">✓</tspan>  codeforces <tspan fill="#FFB703">✓</tspan>  picoCTF <tspan fill="#FFB703">✓</tspan></text>
+
+    <g class="o" style="animation-delay:5.4s"><text x="544" y="340" fill="#FFB703">$</text><rect class="cur" x="560" y="328" width="9" height="16" fill="#e6edf3"/></g>
+  </g>
+</g>
+</svg>

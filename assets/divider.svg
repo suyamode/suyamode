@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="14" viewBox="0 0 1000 14" role="img" aria-label="">
+<defs><pattern id="t" width="48" height="14" patternUnits="userSpaceOnUse">
+  <path d="M0 7 7 0 14 7 7 14Z" fill="#FFB703"/><path d="M14 7 19 2 24 7 19 12Z" fill="#FB8500"/>
+  <path d="M24 7 31 0 38 7 31 14Z" fill="#219EBC"/><path d="M38 7 43 2 48 7 43 12Z" fill="#8ECAE6"/>
+</pattern>
+<linearGradient id="f"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".2" stop-color="#fff"/><stop offset=".8" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<mask id="m"><rect width="1000" height="14" fill="url(#f)"/></mask></defs>
+<style>.s{animation:s 5s linear infinite}@keyframes s{to{transform:translateX(-48px)}}@media (prefers-reduced-motion:reduce){.s{animation:none}}</style>
+<g mask="url(#m)"><rect class="s" width="1096" height="14" fill="url(#t)"/></g>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="490" height="300" viewBox="0 0 490 300" role="img" aria-label="AAU Course Registration: Student enrollment for Addis Ababa University">
+<defs><pattern id="t" width="48" height="8" patternUnits="userSpaceOnUse">
+  <path d="M0 4 4 0 8 4 4 8Z" fill="#FFB703"/><path d="M12 4 16 0 20 4 16 8Z" fill="#FB8500"/>
+  <path d="M24 4 28 0 32 4 28 8Z" fill="#219EBC"/><path d="M36 4 40 0 44 4 40 8Z" fill="#8ECAE6"/></pattern>
+  <clipPath id="c"><rect width="490" height="300" rx="18"/></clipPath></defs>
+<style>.s{font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif}.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}</style>
+<g clip-path="url(#c)">
+<rect width="490" height="300" fill="#0b132b"/>
+<rect width="490" height="8" fill="url(#t)"/>
+<rect x=".5" y=".5" width="489" height="299" rx="18" fill="none" stroke="#1f3b57"/>
+<text x="30" y="62" class="s" font-size="26" font-weight="800" fill="#8ECAE6">AAU Course Registration</text>
+<text x="30" y="90" class="s" font-size="15" fill="#8b949e">Student enrollment for Addis Ababa University</text>
+<g class="m" font-size="14" fill="#e6edf3">
+<text x="30" y="134"><tspan fill="#8ECAE6">+ </tspan>records persist with file streams</text>
+<text x="30" y="160"><tspan fill="#8ECAE6">+ </tspan>validated IDs, credit hours and ECTS</text>
+<text x="30" y="186"><tspan fill="#8ECAE6">+ </tspan>kept in alphabetical order</text>
+<text x="30" y="212"><tspan fill="#8ECAE6">+ </tspan>add, view, update, delete</text>
+</g>
+<text x="30" y="262" class="m" font-size="13" fill="#4CC9F0">c++ / file i/o / console</text>
+<text x="460" y="262" text-anchor="end" class="s" font-size="14" font-weight="600" fill="#8ECAE6">View repository</text>
+</g></svg>
