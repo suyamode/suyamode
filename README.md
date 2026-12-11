@@ -18,7 +18,7 @@
 
 <br/><br/>
 
-<img src="https://komarev.com/ping/?username=suyamode&label=VISITORS&color=f72585&style=flat-square&labelColor=1a1a2e" alt="Visitors" />
+<img src="https://img.shields.io/github/followers/suyamode?label=Followers&color=f72585&style=flat-square&labelColor=1a1a2e" alt="Followers" />
 <img src="https://img.shields.io/badge/Based%20in-Addis%20Ababa%20%F0%9F%87%AA%F0%9F%87%B9-7209b7?style=flat-square&labelColor=1a1a2e" alt="Location" />
 <img src="https://img.shields.io/badge/Status-Open%20to%20Opportunities-4cc9f0?style=flat-square&labelColor=1a1a2e" alt="Status" />
 
@@ -134,29 +134,11 @@ Logic, web exploitation and cryptography challenges on **picoCTF**, for fun.
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=suyamode&theme=radical&hide_border=true&background=0D1117&ring=F72585&fire=FF9E00&currStreakLabel=4CC9F0" alt="GitHub streak" />
 
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=suyamode&theme=react-dark&hide_border=true&bg_color=0d1117&color=f72585&line=7209b7&point=4cc9f0&area=true&area_color=7209b7" alt="Activity graph" width="95%" />
-
-<br/><br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=suyamode&theme=radical&no-frame=true&no-bg=true&column=7&margin-w=10" alt="Trophies" />
-
 </div>
 
 <br/>
 
-## `~/contribution-snake` 🐍
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/suyamode/suyamode/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/suyamode/suyamode/output/github-snake.svg" />
-  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/suyamode/suyamode/output/github-snake-dark.svg" />
-</picture>
-
-</div>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,14,18,20&height=3&section=header" width="100%" alt="line" />
 
 <br/>
 
@@ -170,4 +152,6 @@ Logic, web exploitation and cryptography challenges on **picoCTF**, for fun.
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,20,24&height=120&section=footer" width="100%" alt="Footer" />
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,14,18,20&height=3&section=footer" width="100%" alt="line" />
