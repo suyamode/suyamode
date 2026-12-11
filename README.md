@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="header.svg" width="100%" alt="Hana B. - animated header" />
+<img src="header(1).svg" width="100%" alt="Hana B. - animated header" />
 
 <br/>
 
@@ -29,12 +29,15 @@
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,14,18,20&height=3&section=header" width="100%" alt="line" />
 
 <br/>
-
 ## `~/about-me`
 
-<img align="right" width="320" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Coding animation" />
-
 I'm a **Computer Science undergraduate** who loves crafting intuitive web apps, cracking algorithmic puzzles, and building things that make people go *"oh, that's clean."* ✨
+
+<div align="center">
+
+<img width="320" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Coding animation" />
+
+</div>
 
 ```javascript
 const hana = {
@@ -42,11 +45,12 @@ const hana = {
   location: "Addis Ababa 🇪🇹",
   languages: ["JavaScript", "Java", "Python", "C++"],
   currentFocus: ["Full-Stack Web Dev", "DSA", "CTFs"],
-  stack: ["Node.js", "Express.js", "Tailwind CSS", "Bootstrap", "Git"],
+  stack: ["Node.js", "Express.js", "Tailwind", "Bootstrap", "Git"],
   learning: ["React.js", "Python"],
   hobbies: ["Drawing", "Reading", "Writing", "Gym", "Coding"],
-  funFact: "Debugs code and argues with book characters with equal stubbornness 📖"
+  funFact: "Debugs code and argues with book characters stubbornly 📖"
 };
+ 
 ```
 
 <br/>
