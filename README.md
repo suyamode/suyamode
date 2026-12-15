@@ -17,12 +17,25 @@
 
 <img src="./assets/about.svg" width="100%" alt="Location Addis Ababa; CS undergrad and full-stack developer; JavaScript, Java, Python, C++; React, Tailwind, Bootstrap; Node.js, Express, MySQL; LeetCode, Codeforces, picoCTF; sketching, reading, writing, lifting" />
 
-### `~/projects`
+### `~/featured-projects`
+
+<p align="center">
+<a href="https://github.com/suyamode/AI-powered-forum-project"><img src="./assets/project-forum.svg" width="49%" alt="AI-Powered Forum: semantic search, AI-assisted Q&A and RAG document chat" /></a>
+<a href="https://github.com/suyamode/chatgpt-clone"><img src="./assets/project-chatgpt.svg" width="49%" alt="ChatGPT Clone: Gemini-powered conversational app with saved conversations" /></a>
+</p>
+
+<p align="center">
+<a href="https://evangadi-qa-forum.vercel.app/">Live forum demo</a>
+&nbsp; · &nbsp;
+<a href="https://chatgpt-clone-eight-rosy.vercel.app">Live ChatGPT clone</a>
+</p>
+
+### `~/more-projects`
 
 <a href="https://github.com/suyamode/HabeshaApp"><img src="./assets/project-habesha.svg" width="49%" alt="Habesha Ceremonies: Java Swing and MySQL booking system with Amharic and English UI" /></a>
 <a href="https://github.com/suyamode/AAU-Course-Registration"><img src="./assets/project-aau.svg" width="49%" alt="AAU Course Registration: C++ console app with persistent, sorted student records" /></a>
 
-<p align="center"><a href="https://hanna-s-portfolio-xi.vercel.app/">More projects on my portfolio</a></p>
+<p align="center"><a href="https://hanna-s-portfolio-xi.vercel.app/">Explore all projects on my portfolio →</a></p>
 
 ### `~/now`
 
