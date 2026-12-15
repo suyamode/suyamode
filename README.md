@@ -25,9 +25,13 @@
 </p>
 
 <p align="center">
-<a href="https://evangadi-qa-forum.vercel.app/">Live forum demo</a>
-&nbsp; · &nbsp;
-<a href="https://chatgpt-clone-eight-rosy.vercel.app">Live ChatGPT clone</a>
+<a href="https://evangadi-qa-forum.vercel.app/"><img src="https://img.shields.io/badge/▶_LIVE_DEMO-AI--Powered_Forum-16A34A?style=for-the-badge&logo=vercel&logoColor=white" alt="Open AI-Powered Forum live demo" /></a>
+&nbsp;
+<a href="https://github.com/suyamode/AI-powered-forum-project"><img src="https://img.shields.io/badge/SOURCE_CODE-GitHub-0b132b?style=for-the-badge&logo=github" alt="AI-Powered Forum source code" /></a>
+<br/>
+<a href="https://chatgpt-clone-eight-rosy.vercel.app"><img src="https://img.shields.io/badge/▶_LIVE_DEMO-ChatGPT_Clone-16A34A?style=for-the-badge&logo=vercel&logoColor=white" alt="Open ChatGPT Clone live demo" /></a>
+&nbsp;
+<a href="https://github.com/suyamode/chatgpt-clone"><img src="https://img.shields.io/badge/SOURCE_CODE-GitHub-0b132b?style=for-the-badge&logo=github" alt="ChatGPT Clone source code" /></a>
 </p>
 
 ### `~/more-projects`
