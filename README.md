@@ -19,20 +19,44 @@
 
 ### `~/featured-projects`
 
-<p align="center">
-<a href="https://github.com/suyamode/AI-powered-forum-project"><img src="https://raw.githubusercontent.com/suyamode/suyamode/main/assets/project-forum.svg" width="49%" alt="AI-Powered Forum: semantic search, AI-assisted Q&A and RAG document chat" /></a>
-<a href="https://github.com/suyamode/chatgpt-clone"><img src="https://raw.githubusercontent.com/suyamode/suyamode/main/assets/project-chatgpt.svg" width="49%" alt="ChatGPT Clone: Gemini-powered conversational app with saved conversations" /></a>
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3>AI-Powered Forum</h3>
+<p>A smarter space for technical questions and answers.</p>
+<ul>
+<li>Semantic search and duplicate detection</li>
+<li>AI-assisted suggestions and answer-fit checks</li>
+<li>Chat with course PDFs using RAG citations</li>
+<li>Authentication and community features</li>
+</ul>
+<p><strong>React · Node.js · Express · MySQL · Gemini</strong></p>
+<p>
+<a href="https://evangadi-qa-forum.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-16A34A?style=for-the-badge&logo=vercel&logoColor=white" alt="AI Forum live demo"></a>
+<a href="https://github.com/suyamode/AI-powered-forum-project"><img src="https://img.shields.io/badge/Source_Code-0b132b?style=for-the-badge&logo=github&logoColor=white" alt="AI Forum source code"></a>
 </p>
 
-<p align="center">
-<a href="https://evangadi-qa-forum.vercel.app/"><img src="https://img.shields.io/badge/▶_LIVE_DEMO-AI--Powered_Forum-16A34A?style=for-the-badge&logo=vercel&logoColor=white" alt="Open AI-Powered Forum live demo" /></a>
-&nbsp;
-<a href="https://github.com/suyamode/AI-powered-forum-project"><img src="https://img.shields.io/badge/SOURCE_CODE-GitHub-0b132b?style=for-the-badge&logo=github" alt="AI-Powered Forum source code" /></a>
-<br/>
-<a href="https://chatgpt-clone-eight-rosy.vercel.app"><img src="https://img.shields.io/badge/▶_LIVE_DEMO-ChatGPT_Clone-16A34A?style=for-the-badge&logo=vercel&logoColor=white" alt="Open ChatGPT Clone live demo" /></a>
-&nbsp;
-<a href="https://github.com/suyamode/chatgpt-clone"><img src="https://img.shields.io/badge/SOURCE_CODE-GitHub-0b132b?style=for-the-badge&logo=github" alt="ChatGPT Clone source code" /></a>
+</td>
+<td width="50%" valign="top">
+
+<h3>ChatGPT Clone</h3>
+<p>A Gemini-powered conversational app with saved conversations.</p>
+<ul>
+<li>AI-powered conversational interface</li>
+<li>Persistent conversation history</li>
+<li>React and Vite frontend</li>
+<li>Express API with MySQL storage</li>
+</ul>
+<p><strong>React · Vite · Node.js · Express · MySQL · Gemini</strong></p>
+<p>
+<a href="https://chatgpt-clone-eight-rosy.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-16A34A?style=for-the-badge&logo=vercel&logoColor=white" alt="ChatGPT Clone live demo"></a>
+<a href="https://github.com/suyamode/chatgpt-clone"><img src="https://img.shields.io/badge/Source_Code-0b132b?style=for-the-badge&logo=github&logoColor=white" alt="ChatGPT Clone source code"></a>
 </p>
+
+</td>
+</tr>
+</table>
 
 ### `~/more-projects`
 
