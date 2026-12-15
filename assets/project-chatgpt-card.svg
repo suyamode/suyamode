@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520">
+<defs><linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#17162f"/><stop offset="1" stop-color="#0a1023"/></linearGradient><linearGradient id="violet" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#a78bfa"/><stop offset="1" stop-color="#4cc9f0"/></linearGradient><filter id="blur2"><feGaussianBlur stdDeviation="36"/></filter></defs>
+<rect x="8" y="8" width="884" height="504" rx="30" fill="url(#bg2)" stroke="#45406b" stroke-width="2"/>
+<circle cx="760" cy="105" r="115" fill="#8b5cf6" opacity=".2" filter="url(#blur2)"/><circle cx="130" cy="445" r="105" fill="#4cc9f0" opacity=".11" filter="url(#blur2)"/>
+<path d="M36 90H864" stroke="#45406b"/><circle cx="52" cy="52" r="7" fill="#fb8500"/><circle cx="76" cy="52" r="7" fill="#ffb703"/><circle cx="100" cy="52" r="7" fill="#a78bfa"/>
+<text x="48" y="145" fill="#c4b5fd" font-family="Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="4">02 / FEATURED BUILD</text>
+<text x="48" y="205" fill="#fff8e9" font-family="Arial,sans-serif" font-size="50" font-weight="800">ChatGPT Clone</text>
+<text x="50" y="244" fill="#c3c5df" font-family="Arial,sans-serif" font-size="21">A Gemini-powered assistant with saved conversations.</text>
+<g transform="translate(48 285)"><rect width="385" height="154" rx="18" fill="#171b38" stroke="#514879"/><rect x="16" y="16" width="353" height="122" rx="12" fill="#10152d"/><circle cx="39" cy="39" r="11" fill="url(#violet)"/><text x="61" y="44" fill="#eeeaff" font-family="Arial,sans-serif" font-size="15" font-weight="700">AI Assistant</text>
+<rect x="22" y="62" width="250" height="29" rx="9" fill="#28264c"/><text x="36" y="82" fill="#dedaf7" font-family="Arial,sans-serif" font-size="13">Explain React state simply</text>
+<rect x="104" y="101" width="244" height="25" rx="9" fill="#30345e"/><text x="118" y="118" fill="#bfefff" font-family="Arial,sans-serif" font-size="12">State stores changing UI data...</text></g>
+<g transform="translate(475 292)"><text x="0" y="0" fill="#eeeaff" font-family="Arial,sans-serif" font-size="18" font-weight="700">BUILT WITH</text>
+<g font-family="Arial,sans-serif" font-size="16" font-weight="700"><rect y="20" width="104" height="38" rx="10" fill="#183b67" stroke="#2f6fb1"/><text x="52" y="45" text-anchor="middle" fill="#8ed8ff">React</text><rect x="116" y="20" width="104" height="38" rx="10" fill="#3a2d54" stroke="#7654a4"/><text x="168" y="45" text-anchor="middle" fill="#d5b9ff">Vite</text><rect y="70" width="104" height="38" rx="10" fill="#173d38" stroke="#2e796d"/><text x="52" y="95" text-anchor="middle" fill="#9ce8d8">Node.js</text><rect x="116" y="70" width="120" height="38" rx="10" fill="#49391c" stroke="#8e6b2a"/><text x="176" y="95" text-anchor="middle" fill="#ffd780">MySQL</text><rect y="120" width="104" height="38" rx="10" fill="#183d48" stroke="#327d91"/><text x="52" y="145" text-anchor="middle" fill="#8be5f5">Gemini</text></g></g>
+<text x="48" y="478" fill="#a39bc9" font-family="Arial,sans-serif" font-size="14" letter-spacing="2">AI CONVERSATIONS  •  CHAT HISTORY  •  EXPRESS API</text>
+<path d="M820 455l18 18m0-18l-18 18" stroke="#a78bfa" stroke-width="3" stroke-linecap="round"/>
+</svg>
