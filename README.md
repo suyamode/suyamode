@@ -20,8 +20,8 @@
 ### `~/featured-projects`
 
 <p align="center">
-<a href="https://github.com/suyamode/AI-powered-forum-project"><img src="./assets/project-forum.svg" width="49%" alt="AI-Powered Forum: semantic search, AI-assisted Q&A and RAG document chat" /></a>
-<a href="https://github.com/suyamode/chatgpt-clone"><img src="./assets/project-chatgpt.svg" width="49%" alt="ChatGPT Clone: Gemini-powered conversational app with saved conversations" /></a>
+<a href="https://github.com/suyamode/AI-powered-forum-project"><img src="https://raw.githubusercontent.com/suyamode/suyamode/main/assets/project-forum.svg" width="49%" alt="AI-Powered Forum: semantic search, AI-assisted Q&A and RAG document chat" /></a>
+<a href="https://github.com/suyamode/chatgpt-clone"><img src="https://raw.githubusercontent.com/suyamode/suyamode/main/assets/project-chatgpt.svg" width="49%" alt="ChatGPT Clone: Gemini-powered conversational app with saved conversations" /></a>
 </p>
 
 <p align="center">
