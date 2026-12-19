@@ -53,13 +53,14 @@
 <img src="https://skillicons.dev/icons?i=js,java,py,cpp,html,css,react,nodejs,express,tailwind,bootstrap,mysql,git,github,vscode,idea,vercel&perline=9&theme=dark" alt="JavaScript, Java, Python, C++, HTML, CSS, React, Node.js, Express, Tailwind, Bootstrap, MySQL, Git, GitHub, VS Code, IntelliJ IDEA, Vercel" />
 </div>
 
-### `~/stats`
+ ### `~/stats`
 <img src="https://raw.githubusercontent.com/suyamode/suyamode/output/snake.svg" width="100%" alt="Contribution snake" />
 <div align="center">
-<img height="170" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=suyamode&layout=compact&hide_border=true&card_width=400&bg_color=0b132b&title_color=FFB703&text_color=e6edf3" alt="Top languages" />
-<img height="170" src="https://leetcard.jacoblin.cool/hanichoo?theme=dark&font=Baloo%202&border=false&ext=heatmap" alt="LeetCode stats" />
-<br/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=suyamode&hide_border=true&background=0b132b&ring=FFB703&fire=FB8500&currStreakNum=FFFFFF&currStreakLabel=4CC9F0&sideNums=FFFFFF&sideLabels=8ECAE6&dates=8b949e" alt="GitHub streak" />
+  <img height="170" src="https://github-readme-stats-fast.vercel.app/api?username=suyamode&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0b132b&title_color=FFB703&icon_color=4CC9F0&text_color=e6edf3" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=suyamode&layout=compact&hide_border=true&card_width=400&bg_color=0b132b&title_color=FFB703&text_color=e6edf3" alt="Top languages" />
+  <br/>
+  <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=suyamode&hide_border=true&background=0b132b&ring=FFB703&fire=FB8500&currStreakNum=FFFFFF&currStreakLabel=4CC9F0&sideNums=FFFFFF&sideLabels=8ECAE6&dates=8b949e" alt="GitHub streak" />
+  <img height="170" src="https://leetcard.jacoblin.cool/hanichoo?theme=dark&font=Baloo%202&border=false&ext=heatmap" alt="LeetCode stats" />
 </div>
 
 <img src="./assets/divider.svg" width="100%" alt="" />
